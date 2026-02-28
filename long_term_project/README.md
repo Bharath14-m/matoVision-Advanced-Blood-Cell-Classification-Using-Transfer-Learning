@@ -203,9 +203,10 @@ Reach out to team members for queries or collaboration.
 
 ## 📄 License
 
-Developed under SmartBridge Long Internship Program 2025.
+Developed under SmartBridge Long Internship Program 2026.
 
 ---
 
-**Last Updated:** February 17, 2026
+**Last Updated:** February 28, 2026
 **Status:** Active Development ✅
+
