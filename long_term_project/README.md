@@ -3,7 +3,7 @@
 An intelligent web-based application for automatic blood cell classification using Transfer Learning and MobileNetV2 deep learning model.
 
 **Project Title:** Hematovision - An Advanced Blood Cells Classification using Transfer Learning
-**Team ID:** LTVIP2026TMIDS65848
+**Team ID:** LTVIP2026TMIDS47792
 **Program:** SmartBridge Long Internship
 
 ---
@@ -209,4 +209,5 @@ Developed under SmartBridge Long Internship Program 2026.
 
 **Last Updated:** February 28, 2026
 **Status:** Active Development ✅
+
 
